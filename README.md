@@ -234,7 +234,7 @@ For live protocol parameters and contract deployments, use the [Params Explorer]
 
 ## Community & Support
 
-- **Discord**: [discord.gg/hightop](https://discord.gg/hightop)
+- **Discord**: [discord.gg/Y6PWmndNaC](https://discord.gg/Y6PWmndNaC)
 - **Twitter/X**: [@underscore_hq](https://x.com/underscore_hq)
 - **GitHub**: [github.com/underscore-finance](https://github.com/underscore-finance/underscore-protocol)
 
