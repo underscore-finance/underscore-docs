@@ -311,7 +311,7 @@ Ready to build on Underscore or learn more about the future of financial infrast
 
 ### Connect With Us
 
-- **Discord Community**: Join our developer discussions at [discord.gg/hightop](https://discord.gg/hightop)
+- **Discord Community**: Join our developer discussions at [discord.gg/Y6PWmndNaC](https://discord.gg/Y6PWmndNaC)
 - **Follow Updates**: Stay informed on Twitter/X [@underscore_hq](https://x.com/underscore_hq)
 - **GitHub**: Explore the code at [github.com/underscore-finance](https://github.com/underscore-finance/underscore-protocol)
 
