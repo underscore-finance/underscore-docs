@@ -403,7 +403,7 @@ Ready to earn AI-optimized yield? [**Open the app →**](https://app.underscore.
 - **Track your position**: Your vault shares appear in any ERC-20 compatible wallet
 - **Use as collateral**: Deposit shares to Ripe Protocol to borrow against your yield
 - **Withdraw anytime**: Redeem shares for underlying assets whenever you need them
-- **Build on vaults**: Integrate into your app via [technical documentation](https://underscore-1.gitbook.io/developers)
+- **Build on vaults**: Integrate into your app via [technical documentation](https://docs.underscore.finance/developers)
 - **Inspect live vault configs**: View current vault parameters and addresses in the [Params Explorer](https://params.underscore.finance/vaults)
 
 For full control over your DeFi strategy, explore [Programmable Wallets](user-wallet.md) with custom managers, payment automation, and more.

@@ -224,7 +224,7 @@ Understanding which payment tool to use for different situations:
 
 ## Technical Documentation
 
-For developers and integrators: [Complete Technical Documentation](https://underscore-1.gitbook.io/developers/)
+For developers and integrators: [Complete Technical Documentation](https://docs.underscore.finance/developers)
 
 Build on Underscore's infrastructure with detailed guides on smart contract architecture, Lego Partner integrations, and security models. Over 30 production contracts documented with integration examples.
 
